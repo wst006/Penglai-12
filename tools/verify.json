@@ -1,0 +1,174 @@
+[
+  {
+    "name": "guide",
+    "commands": [
+      "function pl:guide",
+      "function pl:more",
+      "function pl:weather",
+      "function pl:poem"
+    ],
+    "wait": 3,
+    "after": 1.5
+  },
+  {
+    "name": "dinghy",
+    "commands": [
+      "function pl:boat"
+    ],
+    "wait": 1.5,
+    "after": 2
+  },
+  {
+    "name": "tour",
+    "commands": [
+      "function pl:next"
+    ],
+    "wait": 1.5,
+    "after": 2
+  },
+  {
+    "name": "peak",
+    "commands": [
+      "function pl:next"
+    ],
+    "wait": 1.5,
+    "after": 2
+  },
+  {
+    "name": "sky",
+    "pos": [
+      64,
+      318,
+      -284,
+      149,
+      20
+    ],
+    "fov": 65,
+    "wait": 2
+  },
+  {
+    "name": "kun",
+    "pos": [
+      -198,
+      245,
+      -294,
+      165,
+      12
+    ],
+    "fov": 59,
+    "wait": 2
+  },
+  {
+    "name": "jian",
+    "pos": [
+      -305,
+      191,
+      -84,
+      151,
+      7
+    ],
+    "fov": 74,
+    "wait": 2
+  },
+  {
+    "name": "blade",
+    "pos": [
+      -442,
+      201,
+      -79,
+      -164,
+      10
+    ],
+    "fov": 72,
+    "wait": 2
+  },
+  {
+    "name": "head",
+    "pos": [
+      -288,
+      210,
+      -92,
+      146,
+      12
+    ],
+    "fov": 72,
+    "wait": 2
+  },
+  {
+    "commands": [
+      "function pl:day"
+    ],
+    "after": 2,
+    "wait": 2,
+    "fov": 57,
+    "name": "dragon",
+    "pos": [
+      554,
+      246,
+      -113,
+      116,
+      14
+    ]
+  },
+  {
+    "wait": 2,
+    "fov": 61,
+    "name": "curve",
+    "pos": [
+      501,
+      255,
+      -17,
+      139,
+      19
+    ]
+  },
+  {
+    "wait": 2,
+    "fov": 56,
+    "name": "coil",
+    "pos": [
+      396,
+      226,
+      42,
+      158,
+      12
+    ]
+  },
+  {
+    "name": "moon",
+    "fov": 57,
+    "pos": [
+      609,
+      156,
+      140,
+      177,
+      -9
+    ],
+    "wait": 4,
+    "commands": [
+      "function pl:moon"
+    ],
+    "after": 5
+  },
+  {
+    "wait": 4,
+    "fov": 56,
+    "name": "luna",
+    "pos": [
+      594,
+      174,
+      188,
+      -177,
+      -2
+    ]
+  },
+  {
+    "commands": [
+      "function pl:dawn",
+      "function pl:welcome"
+    ],
+    "wait": 1.5,
+    "name": "again",
+    "after": 7
+  }
+]

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>蓬莱 · 海上十二洲 | 实机图卷</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#f6efdf;background:#0b1e25;font:15px/1.65 'Microsoft YaHei',sans-serif}main{max-width:1590px;padding:18px 4vw 36px;margin:auto}header,footer,.bar,nav,.title{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}h1,h2,p{margin:0}h1{font:clamp(32px,3.5vw,52px)/1.35 STXingkai,KaiTi,serif;letter-spacing:.1em;color:#f3d39c}header{margin-bottom:16px}.mark{background:#a9452e;color:#ffedd6;border:3px double #ebae82;padding:4px 6px;line-height:1;font:18px/1.26 KaiTi;writing-mode:vertical-rl}small,.sub{color:#adbfba;letter-spacing:.06em}a,button{cursor:pointer;color:#efd19d;background:transparent;text-decoration:none;font:inherit;border:0;padding:3px}a:hover,button:hover{color:white;text-decoration:underline}.view{position:relative;background:#08161b;overflow:hidden;display:grid;place-items:center;border:1px solid #5b706e}.view img{width:100%;height:min(65vh,50vw);object-fit:contain;display:block}.view #prev,.view #next{position:absolute;top:45%;font:42px/1 serif;background:#08161b88;color:#ffedd6;width:44px;height:64px}#prev{left:0}#next{right:0}.bar{padding:15px 0 14px}h2{font:30px KaiTi;color:#fff8ea}.num{font:18px Consolas;color:#f5cf88}.small{font-size:13px}.scroller{display:flex;overflow:auto;gap:10px;padding-bottom:10px;scrollbar-color:#a79976 #19313a}.scroller button{flex:0 0 137px;display:grid;gap:5px;text-align:left;color:#acc0bb;font-size:13px}.scroller img{width:137px;aspect-ratio:16/9;opacity:.72}.scroller .active{color:#fff2d5}.active img{opacity:1;outline:2px solid #f1cb82}footer{margin-top:16px;border-top:1px solid #26424b;padding-top:12px}code{font:14px Consolas;color:#adc4c3}dialog{padding:0;background:#0c222a;color:white;border:1px solid #928762;width:min(1450px,96vw)}dialog::backdrop{background:#020d14dd}dialog img{width:100%;display:block;max-height:77vh;object-fit:contain}dialog nav{padding:12px 20px}nav{justify-content:start}button:focus-visible,a:focus-visible{outline:2px solid gold}#tips{font-size:14px}#manual{padding:20px}#manual p{margin:12px 0}#list{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:6px}#list button{background:#153239;font-size:15px;padding:7px}@media(max-width:720px){main{padding:10px}.view img{height:54vw}.view #prev,.view #next{top:37%;width:26px;font-size:30px;height:44px}.title,nav,.bar{gap:9px}h2{font-size:23px}.scroller button{flex-basis:110px}.scroller img{width:110px}code{font-size:12px}.sub{font-size:12px}}
+</style>
+<main>
+<header><div class="title"><span class="mark">东海</span><h1>蓬莱 · 海上十二洲</h1></div>
+<nav><button onclick="openPanel('atlas')">十二洲舆图</button><button onclick="openPanel('manual')">游览指令</button><a href="十二洲鸟瞰_离线.png" target="_blank">离线鸟瞰 ↗</a><button id="auto">自动展卷</button></nav></header>
+<section class="view"><a id="original" target="_blank"><img id="hero" alt=""></a><button id="prev" aria-label="上一幅">‹</button><button id="next" aria-label="下一幅">›</button></section>
+<section class="bar"><div class="title"><span class="num" id="n"></span><h2 id="caption"></h2><span class="sub" id="meta"></span></div>
+<nav><code id="position"></code><button id="copy">复制机位</button><a id="full" target="_blank">原图 ↗</a></nav></section>
+<div class="scroller" id="row"></div>
+<footer><small>Java 26.4 · Fabric 0.20.1　｜　1920 × 1080 实机截图　｜　无光影 · 无外置材质包</small><small id="tips" aria-live="polite">左右键换景。空中机位请先双击空格飞行。</small></footer>
+</main>
+<dialog id="atlas"><nav><a href="十二洲舆图.png" target="_blank">打开高清舆图 ↗</a><button onclick="this.closest('dialog').close()">收起 ✕</button></nav><img src="十二洲舆图.png" alt="按区块最高地表绘制的十二洲地图"></dialog>
+<dialog id="manual"><nav><h2>循图访仙</h2><button onclick="this.closest('dialog').close()">收起 ✕</button></nav><p>点击复制命令，再在游戏聊天栏粘贴。导览落点有实地支撑。图卷中的摄影坐标含空中机位，请用旁观模式或创造飞行。</p><div id="list"></div><p id="cmd"></p></dialog>
+<script>
+const items=ALBUM_DATA, links=MENU_DATA, $=id=>document.getElementById(id);
+let idx=0,timer;
+function show(i){idx=(i+items.length)%items.length;let o=items[idx];let src='previews/'+o.name+'.png';$('hero').src=src;$('hero').alt=o.title;$('original').href=$('full').href=src;$('n').textContent=o.name+' / '+items.length;$('caption').textContent=o.title;$('meta').textContent=o.sky+'   ·   视野 '+o.fov+'°';$('position').textContent='/tp @s '+o.pos.join(' ');[...$('row').children].forEach((b,k)=>b.classList.toggle('active',k===idx));let b=$('row').children[idx];$('row').scrollLeft=b.offsetLeft-$('row').offsetLeft-($('row').clientWidth-b.clientWidth)/2;location.hash=o.name}
+async function copy(s){$('cmd').textContent=s;try{await navigator.clipboard.writeText(s);$('tips').textContent='已复制  '+s}catch(e){prompt('请复制游戏命令',s)}}
+function auto(){if(timer){clearInterval(timer);timer=null;$('auto').textContent='自动展卷'}else{timer=setInterval(()=>show(idx+1),5800);$('auto').textContent='暂停展卷'}}
+function openPanel(id){if(timer)auto();$(id).showModal()}
+items.forEach((o,i)=>{let b=document.createElement('button');b.innerHTML='<img loading="lazy" src="previews/thumb/'+o.name+'.jpg" alt=""><span>'+o.name+'　'+o.title+'</span>';b.onclick=()=>show(i);$('row').append(b)})
+Object.entries(links).forEach(([key,n])=>{let b=document.createElement('button');b.textContent=n+'  ·  '+key;b.onclick=()=>copy('/function pl:'+key);$('list').append(b)})
+$('auto').onclick=auto;$('copy').onclick=()=>copy($('position').textContent);$('prev').onclick=()=>show(idx-1);$('next').onclick=()=>show(idx+1);
+onkeydown=e=>{if(document.querySelector('dialog[open]'))return;if(e.key==='ArrowLeft')show(idx-1);if(e.key==='ArrowRight')show(idx+1)};
+show(Math.max(0,items.findIndex(o=>o.name===location.hash.slice(1))))
+</script></html>

@@ -1,0 +1,11 @@
+/work/
+/Penglai_12/
+/require.txt
+/*完整工程*.zip
+/reports/project.sha256
+/reports/install.txt
+*.log
+*.class
+*.dll
+__pycache__/
+*.pyc

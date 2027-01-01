@@ -1,0 +1,176 @@
+[
+ {
+  "name": "arrival",
+  "fov": 70,
+  "wait": 2,
+  "commands": [
+   "function pl:guide"
+  ],
+  "after": 2
+ },
+ {
+  "name": "prow",
+  "fov": 70,
+  "wait": 2,
+  "commands": [
+   "function pl:boat"
+  ],
+  "after": 2
+ },
+ {
+  "name": "boatride",
+  "fov": 70,
+  "wait": 2,
+  "commands": [
+   "function pl:home"
+  ],
+  "after": 2
+ },
+ {
+  "name": "sky",
+  "fov": 70,
+  "wait": 2,
+  "commands": [
+   "function pl:sky"
+  ],
+  "after": 2
+ },
+ {
+  "name": "dragon",
+  "fov": 70,
+  "wait": 2,
+  "commands": [
+   "function pl:dragon"
+  ],
+  "after": 2
+ },
+ {
+  "name": "cave",
+  "fov": 75,
+  "wait": 2,
+  "commands": [
+   "function pl:cave"
+  ],
+  "after": 2
+ },
+ {
+  "name": "glade",
+  "pos": [
+   -21,
+   87,
+   594,
+   159,
+   -5
+  ],
+  "fov": 76,
+  "wait": 2
+ },
+ {
+  "name": "glade2",
+  "pos": [
+   -15,
+   103,
+   574,
+   132,
+   23
+  ],
+  "fov": 80,
+  "wait": 2
+ },
+ {
+  "name": "glade3",
+  "pos": [
+   -38,
+   82,
+   583,
+   151,
+   -10
+  ],
+  "fov": 74,
+  "wait": 2
+ },
+ {
+  "name": "sky2",
+  "pos": [
+   0.5,
+   282,
+   -347,
+   180,
+   4
+  ],
+  "fov": 70,
+  "wait": 2
+ },
+ {
+  "name": "path",
+  "pos": [
+   0.5,
+   213,
+   -239,
+   180,
+   -22
+  ],
+  "fov": 60,
+  "wait": 2
+ },
+ {
+  "name": "whale",
+  "pos": [
+   -178,
+   241,
+   -309,
+   171,
+   14
+  ],
+  "fov": 57,
+  "wait": 2
+ },
+ {
+  "name": "whale2",
+  "pos": [
+   -108,
+   235,
+   -343,
+   143,
+   12
+  ],
+  "fov": 51,
+  "wait": 2
+ },
+ {
+  "name": "eaves",
+  "pos": [
+   34,
+   239,
+   -24,
+   161,
+   -16
+  ],
+  "fov": 66,
+  "wait": 2
+ },
+ {
+  "name": "bracket",
+  "pos": [
+   -12,
+   76,
+   184,
+   -151,
+   -25
+  ],
+  "fov": 62,
+  "wait": 2
+ },
+ {
+  "name": "sky3",
+  "pos": [
+   58,
+   309,
+   -315,
+   149,
+   23
+  ],
+  "fov": 62,
+  "wait": 2
+ }
+]
