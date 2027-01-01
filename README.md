@@ -8,6 +8,15 @@
 
 ![扶桑日出](previews/40.png)
 
+## 授权与视频创作
+
+- **通用代码** 采用 [MIT](LICENSES/MIT.txt)，允许商用，复制时保留许可及版权声明。
+- **地图及专属设计** 采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。欢迎署名后非商业分享，注明改动，发布改编作品时依协议相同方式共享。
+- **自行拍摄和直播** 注明《蓬莱·海上十二洲》、wst006 和 https://github.com/wst006/Penglai-12 后，可获得平台创作激励、广告分成和直播打赏。商业服、地图销售和品牌广告请另行联系。
+- **影片与配乐** 《雨入蓬莱》和《海上有仙山》单独管理。详见 [授权范围](LICENSE) 和 [视频特别许可与署名示例](COPYRIGHT.md)。
+
+本项目使用 OpenAI Codex 辅助制作，属于玩家作品，非 Minecraft 官方产品，未经 Mojang 或 Microsoft 批准，与两家公司无关联。
+
 ## 制作机器上的安装记录
 
 启动器选择 **26.4 fabric**，进入单人游戏，选择 **蓬莱 · 海上十二洲**。首登建议先给远景几秒时间。创造模式，和平难度，开启命令。推荐 24 至 26 区块视距、模拟距离 8、亮度 90%、视野 70°，关闭原版云层。
@@ -23,7 +32,7 @@
 
 ## 备份与异机安装
 
-未游玩存档 Penglai_12 与 [世界 ZIP](蓬莱·海上十二洲_Java26.4_Fabric.zip) 内容一致。备份只含一层 Penglai_12。关闭目标游戏，将整个文件夹复制到该实例的 saves，使层级为 `saves/Penglai_12/level.dat`。若有同名目录，请把新副本改名，避免覆盖进度。保留内置 datapacks 目录。ZIP 校验见 [archive.sha256](reports/archive.sha256)，另有逐文件 [SHA-256 清单](reports/world_hashes.json)。
+[世界 ZIP](蓬莱·海上十二洲_Java26.4_Fabric.zip) 在未游玩存档的 82 个原始文件之外附带 4 份授权文件。备份只含一层 Penglai_12。关闭目标游戏，将整个文件夹复制到该实例的 saves，使层级为 `saves/Penglai_12/level.dat`。若有同名目录，请把新副本改名，避免覆盖进度。保留内置 datapacks 目录。ZIP 校验见 [archive.sha256](reports/archive.sha256)，另有原始 82 个游戏文件的 [SHA-256 清单](reports/world_hashes.json)。
 
 世界采用原版方块及随存档加载的数据包，不要求额外安装任何模组或材质。工程包中不含游戏客户端、账户资料、光影与第三方模组。若解压完整工程包，请用其中独立的世界 ZIP 还原游玩副本。
 

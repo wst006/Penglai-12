@@ -1,0 +1,27 @@
+蓬莱 · 海上十二洲 | Penglai-12
+Copyright © 2027 wst006
+https://github.com/wst006/Penglai-12
+
+本项目按内容分别授权。以下范围同样适用于随地图分发的文件。
+
+1. 通用软件代码 | MIT
+src/、tools/、clientlab/ 下的通用程序代码、构建与校验工具、摄影工具、
+图卷的通用脚本和样式、数据包中的通用命令逻辑适用 MIT。
+许可全文见 LICENSES/MIT.txt。复制软件或其实质部分时请保留版权和许可声明。
+
+2. 地图及作品专属内容 | CC BY-NC-SA 4.0
+世界存档中的原创地图、地形与建筑造型、景观布局、专属设计数据、导览文案、
+十二洲舆图、鸟瞰图、实机图卷和 previews/ 中可授权的创作内容适用本协议。
+详见 LICENSES/CC-BY-NC-SA-4.0.txt
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+同一文件可同时含有软件与作品内容。例如 src/beasts.py、groves.py、heart.py、
+land.py、palace.py、realms.py、tides.py 和 stone.cpp 中的通用算法与实现适用
+MIT，其中体现本作独特造型和空间编排的受保护设计表达适用 CC BY-NC-SA 4.0。
+用程序重建本地图时，该部分的授权不变。仅使用通用工具独立创作的新地图
+不会仅因使用这些工具而受本项目的 CC 协议约束。
+
+3. 视频特别许可、署名示例与保留范围见 COPYRIGHT.md。
+《雨入蓬莱》影片和《海上有仙山》配乐不随仓库授权。
+以上许可仅限 wst006 有权许可的部分。第三方权利及法定使用例外不受影响。
+未明确列入授权范围的其他材料不另行授予许可。
